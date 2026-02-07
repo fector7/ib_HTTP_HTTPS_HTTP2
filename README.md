@@ -31,7 +31,7 @@ vF1qlMzLreRjS8sr9X/37My6y2O+rrDFOwI2BA==
 -----END CERTIFICATE-----
 ```
 
-**[Скачать сертификат (cert.crt)](cert.crt)**
+**[Скачать сертификат (cert.crt)](file/cert.crt)**
 
 * пришлите скриншоты открытия веб-сервера в Windows (в браузере Chrome), на которых видно:
 
